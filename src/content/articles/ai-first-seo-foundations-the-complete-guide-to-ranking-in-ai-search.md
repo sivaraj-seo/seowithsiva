@@ -40,7 +40,7 @@ This guide provides the 10-pillar framework for building search visibility that 
 
 ## What Is AI-First SEO?
 
-AI-First SEO is an evolved framework for search visibility that combines traditional SEO fundamentals with new practices designed for optimal performance in both traditional search rankings and AI-generated answer systems.
+AI-First SEO is an evolved framework for search visibility that combines traditional SEO fundamentals with new practices designed for optimal performance in both traditional search rankings and AI-generated answer systems. The sections below go deeper on the [CITE framework](/blog/cite-framework-get-cited-in-ai-overviews), [how AI platforms retrieve and cite content](/blog/ai-citation-content-optimization), and [tracking AI Mode visibility](/blog/google-ai-mode-visibility-kpi).
 
 **It's not:**
 
@@ -72,7 +72,7 @@ AI-First SEO is an evolved framework for search visibility that combines traditi
 
 ### The Evolution: From 10 Blue Links to AI Synthesis
 
-Five years ago, Google search meant one thing: a list of ten blue links which is a relevant answer for the query. You ranked, you got clicks. It was simple.
+Five years ago, Google search meant one thing: a list of ten blue links which is a relevant answer for the query. You ranked, you got clicks. It was simple. For why searchers are moving to AI answers, read [why users prefer AI search over Google](/blog/why-users-prefer-ai-search-over-google).
 
 That era ended. Today, information discovery is fragmented across platforms - ChatGPT, Perplexity, Claude, and Google AI Overviews - each with different rules for surfacing content.
 
@@ -248,7 +248,7 @@ Brands with active trust profiles are cited 75x more frequently in AI answers th
 
 ### Phase 1: Technical Audit (Weeks 1-2)
 
-Verify foundation:
+Verify foundation: For Google's own guidance on AI Overviews and AI Mode, see [how to optimize for AI Overviews and AI Mode](/blog/optimize-for-ai-overviews-and-ai-mode-on-google).
 
 - Crawlability and indexation (Search Console audit)
 - Core Web Vitals and mobile experience

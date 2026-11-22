@@ -28,7 +28,7 @@ faqs:
 
 ## What Are Technical SEO Checks?
 
-Technical SEO checks audit your website's infrastructure: the server, code, and configuration beneath your content. Unlike on-page SEO (keywords, headings, copy) or off-page SEO (links, mentions), technical SEO answers one question: *can machines access and understand this site efficiently?*
+Technical SEO checks audit your website's infrastructure: the server, code, and configuration beneath your content. Unlike on-page SEO (keywords, headings, copy) or off-page SEO (links, mentions), technical SEO answers one question: *can machines access and understand this site efficiently?* Each area has a deeper guide: [crawl budget optimization](/blog/crawl-budget-optimization), [schema markup](/blog/schema-markup-guide), [AI crawler access](/blog/blocking-ai-crawlers-ai-search-visibility), [linking social profiles to Search Console](/blog/how-to-link-social-media-to-google-search-console), and [how long Google takes to update](/blog/how-long-google-search-changes-take).
 
 A good technical SEO audit catches the issues that silently suppress rankings: a stray noindex tag, a redirect chain, a JavaScript-rendered product grid that crawlers never see.
 

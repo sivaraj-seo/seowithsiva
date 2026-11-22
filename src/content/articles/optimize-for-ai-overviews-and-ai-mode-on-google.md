@@ -91,7 +91,7 @@ The llms.txt point applies to Google only. Google Search doesn't use the file, s
 
 ## What should you do instead to optimize for AI Overviews and AI Mode?
 
-Google's positive advice is mostly classic SEO. Make pages crawlable and indexable, write original content from real expertise, add useful images and video, and keep local and product details accurate.
+Google's positive advice is mostly classic SEO. Make pages crawlable and indexable, write original content from real expertise, add useful images and video, and keep local and product details accurate. Crawl access is part of this: [which AI crawlers to block or allow](/blog/blocking-ai-crawlers-ai-search-visibility) explains how robots.txt and CDN rules affect visibility. Structured data is covered in the [schema markup guide](/blog/schema-markup-guide), which explains which types still matter.
 
 ### Content
 
@@ -156,7 +156,7 @@ Google's guide can't guarantee AI citations, and it doesn't explain how Google p
 
 ## Your next step
 
-Today, open Search Console, export your top 20 pages by clicks, and run the commodity test from step 4 on each one. Pick the weakest page and add one piece of first-hand material this week.
+Today, open Search Console, export your top 20 pages by clicks, and run the commodity test from step 4 on each one. Pick the weakest page and add one piece of first-hand material this week. For the wider framework, see the [AI-first SEO foundations guide](/blog/ai-first-seo-foundations-the-complete-guide-to-ranking-in-ai-search).
 
 ## Frequently Asked Questions
 

@@ -41,7 +41,7 @@ The user reads, acts, or buys, and does not return to Google to try another resu
 
 ### Search Intent vs Search Intent Satisfaction
 
-Search intent is the goal behind a query. Search intent satisfaction is whether that goal was actually achieved. Intent is a property of the searcher; satisfaction is a property of your page's performance against that intent.
+Search intent is the goal behind a query. Search intent satisfaction is whether that goal was actually achieved. Intent is a property of the searcher; satisfaction is a property of your page's performance against that intent. Related guides cover the [biggest Google ranking factor](/blog/biggest-google-ranking-factor-people-ignore), [people-first content](/blog/people-first-content), [content gap analysis](/blog/content-gap-analysis), and [creator-led content](/blog/creator-led-content-marketing).
 
 A page can match intent on paper and still fail in practice. A "best CRM software" listicle matches commercial intent, but if it lists tools without pricing, screenshots, or real testing, users bounce back to the SERP unsatisfied.
 

@@ -149,7 +149,7 @@ The practical consequence is the useful bit. If you want an edit to an existing 
 
 ## How Do You Make Google Recrawl Sooner?
 
-Five actions, ordered by how much they help. None of them overrides the quality considerations attached to the "never" entries.
+Five actions, ordered by how much they help. None of them overrides the quality considerations attached to the "never" entries. Crawl limits matter here too. See [crawl budget optimization](/blog/crawl-budget-optimization).
 
 1. Request indexing in Search Console with URL Inspection. The direct route for a handful of important URLs. It does not scale, and it is the fastest option for a specific page.
 2. Update and resubmit your sitemap. Sitemap processing typically runs about 24 hours, far faster than the 30-day refresh cycle, so an accurate lastmod on a changed URL is the cheapest signal you can send.
@@ -178,7 +178,7 @@ Four situations, worth naming because a timing table invites false precision.
 
 ## Conclusion
 
-Two things in this data are worth carrying. End-to-end indexing typically takes about 90 minutes, so indexing is rarely the bottleneck. And refreshing a known URL typically takes about 30 days, which is the number that quietly governs nearly every edit you make to an existing page.
+Two things in this data are worth carrying. End-to-end indexing typically takes about 90 minutes, so indexing is rarely the bottleneck. And refreshing a known URL typically takes about 30 days, which is the number that quietly governs nearly every edit you make to an existing page. For the checks that affect indexing, see [technical SEO checks](/blog/technical-seo-checks). The update behind the newest changes is covered in the [Gemini 4 Hydrogen Search update](/blog/gemini-4-hydrogen-search-update). AI Mode measurement is covered in the [AI Mode visibility KPI guide](/blog/google-ai-mode-visibility-kpi).
 
 Put those together and the usual advice inverts. The question is rarely how to get indexed faster. It is how to get recrawled sooner, and whether the page clears the quality bar at all.
 

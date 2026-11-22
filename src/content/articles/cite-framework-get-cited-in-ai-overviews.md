@@ -32,7 +32,7 @@ This distinction matters because it changes everything about how you optimize.
 
 ### Ranking vs. Citation: The Core Shift
 
-A page ranking position 1 for "how to structure content for AI" may not get cited in an AI Overview about the same topic. Here's why.
+A page ranking position 1 for "how to structure content for AI" may not get cited in an AI Overview about the same topic. Here's why. Google's people-first guidance is covered in [people-first content](/blog/people-first-content).
 
 When you rank for a keyword, Google's algorithm has evaluated hundreds of signals - domain authority, backlinks, relevance, engagement - to decide your page is the most valuable result for that exact query.
 
@@ -354,7 +354,7 @@ This is why the top-cited brands in AI search tend to stay there. Momentum matte
 
 ## Conclusion
 
-Traditional SEO is about rankings. AI search is about citations.
+Traditional SEO is about rankings. AI search is about citations. This is one part of a wider approach. The [AI-first SEO foundations guide](/blog/ai-first-seo-foundations-the-complete-guide-to-ranking-in-ai-search) covers the full framework.
 
 Ranking remains important - it's still the baseline filter that gets your content into the candidate pool. But once you're in the top 20, the game changes. AI systems no longer rank pages; they retrieve passages and synthesize them into answers.
 

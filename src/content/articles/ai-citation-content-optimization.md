@@ -239,7 +239,7 @@ Your article doesn't link to related content. AI systems use internal linking si
 
 ## Conclusion
 
-The brands that ignore this will watch their traffic erode as users increasingly go to AI systems instead of search results - and those AI systems cite their better-optimized competitors.
+The brands that ignore this will watch their traffic erode as users increasingly go to AI systems instead of search results - and those AI systems cite their better-optimized competitors. For the wider strategy behind these tactics, see the [AI-first SEO foundations guide](/blog/ai-first-seo-foundations-the-complete-guide-to-ranking-in-ai-search).
 
 The competitive advantage in 2026 goes to content teams that treat AI citation optimization as a distinct discipline, not a side project. It requires dedicated resources, ongoing measurement, and a willingness to rewrite content that ranks well but isn't citation-ready.
 

@@ -63,7 +63,7 @@ The two overlap when a paid creator also has genuine expertise. Most search valu
 
 ## Why Is Creator-Led Content Becoming the Standard in Search?
 
-Four shifts point the same way. Google asks for first-hand experience, shows creators on the results page, and cites creator video in AI Overviews. Audiences also trust independent voices more than brands.
+Four shifts point the same way. Google asks for first-hand experience, shows creators on the results page, and cites creator video in AI Overviews. Audiences also trust independent voices more than brands. YouTube citations in AI answers connect to the [CITE framework](/blog/cite-framework-get-cited-in-ai-overviews).
 
 ### Google asks for first-hand experience
 
@@ -99,7 +99,7 @@ Edelman's [2026 Trust and Brands report](https://www.edelman.com/sites/g/files/a
 
 ## What Does the Evidence Actually Support?
 
-The evidence supports "experience-led" more strongly than "influencer-led." Each claim below is rated by how strong its source is.
+The evidence supports "experience-led" more strongly than "influencer-led." Each claim below is rated by how strong its source is. For Google's first-hand experience criteria, see [people-first content](/blog/people-first-content).
 
 | Claim | Evidence | Strength |
 | ----- | ----- | ----- |
@@ -139,7 +139,7 @@ Track three things by surface, not by format. Watch organic clicks to bylined pa
 
 ## When Does Creator-Led Content Not Work?
 
-Creator-led content fails when the experience is fake, undisclosed, or rented. It also fails when a brand depends on platforms it does not control.
+Creator-led content fails when the experience is fake, undisclosed, or rented. It also fails when a brand depends on platforms it does not control. Intent still decides fit. See [search intent satisfaction](/blog/search-intent-satisfaction).
 
 ### Paid content without disclosure
 

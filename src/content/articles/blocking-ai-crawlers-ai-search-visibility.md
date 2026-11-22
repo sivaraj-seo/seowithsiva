@@ -184,7 +184,7 @@ Block the search and user-fetch tokens for each vendor, *and* turn the Search ge
 
 ## So Should You Block AI Crawlers?
 
-There's no single right answer, but the trade-off is clearer than most debates suggest.
+There's no single right answer, but the trade-off is clearer than most debates suggest. For how Google's AI features use Googlebot and the Search Console control, see [how to optimize for AI Overviews and AI Mode](/blog/optimize-for-ai-overviews-and-ai-mode-on-google).
 
 **Reasons to block training crawlers:**
 
@@ -206,7 +206,7 @@ For most businesses, Goal 2 is the sensible default: opt out of training if you 
 
 ## Conclusion
 
-Blocking AI crawlers doesn't hurt your AI search visibility on its own. Blocking the *wrong* AI crawlers does. Training bots and search bots are separate switches, Google's AI Overviews follow neither, and your CDN may be overriding all of it.
+Blocking AI crawlers doesn't hurt your AI search visibility on its own. Blocking the *wrong* AI crawlers does. Training bots and search bots are separate switches, Google's AI Overviews follow neither, and your CDN may be overriding all of it. For the full set of technical checks, see [technical SEO checks](/blog/technical-seo-checks).
 
 This week, do three things: 
 

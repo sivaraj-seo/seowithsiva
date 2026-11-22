@@ -94,7 +94,7 @@ Less than the coverage implies. Sorting the circulating claims by where each cam
 
 ## Is the November 2026 Core Update the Same Thing?
 
-No. They are separate events that happen to overlap, and conflating them is the most common error in this week's commentary.
+No. They are separate events that happen to overlap, and conflating them is the most common error in this week's commentary. For how long changes like these take to show in Search, see [how long Google search changes take](/blog/how-long-google-search-changes-take).
 
 A core update is a change to Google's ranking systems, announced through the [Search Status Dashboard](https://status.search.google.com/) and rolled out over weeks. A model upgrade changes which model powers AI answers. Different machinery, different surfaces, announced through different channels on different days.
 
@@ -118,7 +118,7 @@ Record what you see and do not attribute it. A chart dated this week showing a d
 
 ## What Should You Do?
 
-Five steps, and the first two are about protecting your ability to answer the question later.
+Five steps, and the first two are about protecting your ability to answer the question later. Track AI Mode separately with the [AI Mode visibility KPI](/blog/google-ai-mode-visibility-kpi).
 
 1. **Annotate your analytics with both dates**, 10 November for the November 2026 core update and 12 November for Hydrogen. In the future, you will not remember that they overlapped.  
 2. **Export a baseline today** if you have not already, covering rankings, organic traffic, and whatever AI citation data you track.  

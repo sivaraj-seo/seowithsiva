@@ -127,7 +127,7 @@ Alongside the report, Google shipped an opt-out toggle that removes a site from 
 
 ## Conclusion
 
-AI Mode now has a first-party report, available to everyone, and it measures one thing. Building a credible KPI means accepting that and constructing the ratio and the prompt log that the report can't give you.
+AI Mode now has a first-party report, available to everyone, and it measures one thing. Building a credible KPI means accepting that and constructing the ratio and the prompt log that the report can't give you. For the wider strategy, see the [AI-first SEO foundations guide](/blog/ai-first-seo-foundations-the-complete-guide-to-ranking-in-ai-search). Google's timing for when changes like these appear in Search is covered in [how long Google search changes take](/blog/how-long-google-search-changes-take).
 
 Export your baseline this week. With data starting May 18, 2026 and no backfill anywhere, the teams that begin exporting now are the only ones who will have a trend line when the question gets asked.
 

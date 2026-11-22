@@ -73,7 +73,7 @@ The intent and format gaps are the two that get misdiagnosed most often, because
 
 ## How Do You Identify Content Gaps?
 
-Six steps. The first four produce the list, and the last two are where most of the value is.
+Six steps. The first four produce the list, and the last two are where most of the value is. Gaps only matter when they match intent. See [search intent satisfaction](/blog/search-intent-satisfaction).
 
 ### Step 1: Define Your Competitor Set
 
@@ -264,7 +264,7 @@ Three uses:
 
 ## How Should You Prioritize What You Find?
 
-Sort the qualified rows on two axes and commit only to the first quadrant.
+Sort the qualified rows on two axes and commit only to the first quadrant. Prioritize gaps by intent, which is what [the biggest Google ranking factor most people ignore](/blog/biggest-google-ranking-factor-people-ignore) is about.
 
 |  | Low effort | High effort |
 | ----- | ----- | ----- |

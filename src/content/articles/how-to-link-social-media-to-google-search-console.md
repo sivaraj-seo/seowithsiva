@@ -133,4 +133,4 @@ No. This data is only accessible to you and those you grant access to in Search 
 
 ## What Next?
 
-Add your first social property to Google Search Console this week. It's free, takes 5 minutes, and starts collecting data you can't get anywhere else.
+Add your first social property to Google Search Console this week. It's free, takes 5 minutes, and starts collecting data you can't get anywhere else. For the wider technical checks, see [technical SEO checks](/blog/technical-seo-checks).

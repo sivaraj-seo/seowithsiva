@@ -145,7 +145,7 @@ Notice where backlinks sit. Not gone, not #1. They function like a credit check 
 
 ## How Do You Optimize for Search Intent Satisfaction?
 
-Follow these seven steps to align a page with search intent and raise its citation potential. The process takes one working session per page and applies to new content and rewrites equally.
+Follow these seven steps to align a page with search intent and raise its citation potential. The process takes one working session per page and applies to new content and rewrites equally. For the full checklist, see [search intent satisfaction](/blog/search-intent-satisfaction).
 
 1. **Search your target keyword in an incognito window.** Record the dominant format of the top 5 results (guide, list, comparison, tool, video).
 2. **Classify the intent.** Match the query against the four intent types. If the SERP mixes intents, pick the dominant one and cover the secondary one in a section.
@@ -167,7 +167,7 @@ Most non-ranking pages fail on intent or information gain, not on technical SEO.
 
 ## Stop Optimizing for a Factor That Doesn't Exist
 
-The search for the #1 ranking factor is the wrong search. Google rewards pages that end the search journey, add information the index doesn't have, and come from sites it recognizes as subject authorities. Backlinks and keywords still count, but they're the visible tip of the iceberg, and everyone already has them covered.
+The search for the #1 ranking factor is the wrong search. Google rewards pages that end the search journey, add information the index doesn't have, and come from sites it recognizes as subject authorities. Backlinks and keywords still count, but they're the visible tip of the iceberg, and everyone already has them covered. Google's self-assessment questions are in [people-first content](/blog/people-first-content).
 
 If you want a second set of eyes on where your content sits on the iceberg, SEOwithSiva runs intent and AI-visibility audits that show exactly which of the 10 signals your pages are missing. Start with your highest-traffic page that's stuck on page two. That's almost always an intent problem wearing a link problem's clothes.
 

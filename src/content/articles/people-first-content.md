@@ -206,7 +206,7 @@ Seven steps. Step 7 is Google's own instruction and the one almost nobody follow
 
 ## Conclusion
 
-The article is 38 uncomfortable questions and two sentences most people only half-quote. Trust is the outcome; experience and expertise and authoritativeness feed it, and you do not need all three.
+The article is 38 uncomfortable questions and two sentences most people only half-quote. Trust is the outcome; experience and expertise and authoritativeness feed it, and you do not need all three. For the intent side of quality, read [search intent satisfaction](/blog/search-intent-satisfaction).
 
 The newest useful part is the effort standard. Google does not call AI-assisted content effortless; it names bulk generation without oversight or curation as the thing that is, and it credits human work on "the systems powering it" as effort. That is a buildable instruction rather than a warning.
 

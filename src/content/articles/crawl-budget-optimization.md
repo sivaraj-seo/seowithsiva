@@ -203,13 +203,15 @@ Google crawls mostly with its smartphone crawler. If your mobile HTML drops link
 
 ## What About AI Crawlers?
 
-GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and others don't use Google's crawl budget, but they do use your server's capacity. If aggressive bots slow your server, Google's crawl health signals drop too, and Googlebot crawls less.
+GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and others don't use Google's crawl budget, but they do use your server's capacity. If aggressive bots slow your server, Google's crawl health signals drop too, and Googlebot crawls less. For which AI bots to allow or block, see [does blocking AI crawlers hurt AI search visibility?](/blog/blocking-ai-crawlers-ai-search-visibility).
 
 * Check logs for non-Google bot volume and verify bots against their published IP ranges  
 * Block training crawlers you don't want, and rate-limit at the CDN rather than letting them overload the origin  
 * Don't block AI search/retrieval bots by accident if you want visibility in AI answers
 
 ## Conclusion
+
+For the wider audit these checks belong to, see [technical SEO checks](/blog/technical-seo-checks).
 
 * Most sites don't have a crawl budget problem; they have a crawl *waste* problem. Before trying to get Google to crawl more, make sure it isn't spending its visits on sort orders, cart links, soft 404s, and redirect chains.  
 * Start with three steps this week: export your Crawl stats baseline, run the log script above to see where Googlebot actually spends its time, and block the biggest parameter pattern that has no search value. Then measure again in 30 days.

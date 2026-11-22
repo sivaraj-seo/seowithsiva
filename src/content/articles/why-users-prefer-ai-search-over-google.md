@@ -121,7 +121,7 @@ Bain found 80% of consumers rely on zero-click results at least 40% of the time.
 
 ## Do Users Trust AI Search Answers?
 
-Partly. Half of people who see AI answers trust them, and most double-check important ones elsewhere.
+Partly. Half of people who see AI answers trust them, and most double-check important ones elsewhere. For how each platform chooses which sources to cite, see [how AI platforms retrieve and cite content](/blog/ai-citation-content-optimization).
 
 ### How many people trust AI answers?
 
@@ -137,7 +137,7 @@ Among people who saw AI answers, the Reuters Institute found that 33% always or 
 
 ## What Does the Preference for AI Search Mean for Your Content?
 
-Each reason users give points to a change in how pages should be written. The table below maps the evidence to the response.
+Each reason users give points to a change in how pages should be written. The table below maps the evidence to the response. For the full framework, read the [AI-first SEO foundations guide](/blog/ai-first-seo-foundations-the-complete-guide-to-ranking-in-ai-search).
 
 | Why users prefer AI | Evidence | What to change on your pages |
 | ----- | ----- | ----- |
