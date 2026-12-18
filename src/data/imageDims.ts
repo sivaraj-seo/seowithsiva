@@ -2,9 +2,11 @@
 // Intrinsic pixel dimensions for article banner images, used to set explicit
 // width/height on <img> tags and prevent layout shift (CLS).
 export const imageDims: Record<string, { width: number; height: number }> = {
+  '/images/aeo-and-geo-strategy.webp': { width: 1200, height: 630 },
   '/images/ai-first-seo-foundations.webp': { width: 1200, height: 630 },
   '/images/blocking-ai-crawlers-ai-search-visibility.webp': { width: 1200, height: 630 },
   '/images/cite-framework.webp': { width: 1200, height: 630 },
+  '/images/clarity-mcp-server-ai-visibility.webp': { width: 1200, height: 630 },
   '/images/content-gap-analysis.webp': { width: 1200, height: 630 },
   '/images/crawl-budget-optimization.webp': { width: 1200, height: 630 },
   '/images/creator-led-content-marketing.webp': { width: 1200, height: 630 },
