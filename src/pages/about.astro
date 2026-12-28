@@ -7,17 +7,122 @@ const title = 'About C. Sivaraj – SEO Analyst & AEO / GEO Specialist';
 const description = "I'm C. Sivaraj, an SEO Analyst and AEO/GEO specialist with 7+ years of enterprise SEO experience helping brands rank in Google, ChatGPT, and Perplexity.";
 const keywords = 'C. Sivaraj, SEO analyst, AEO, GEO, AI search optimization, enterprise SEO';
 
+const site = 'https://www.seowithsiva.com';
+// Same @id the rest of the site uses for this person, so every page describes one entity.
+const personId = `${site}/#person`;
+const org = (name: string) => ({ '@type': 'Organization', name });
+const credential = (name: string, issuer: string) => ({
+  '@type': 'EducationalOccupationalCredential',
+  name,
+  recognizedBy: org(issuer),
+});
+
 const aboutPageSchema = {
   '@context': 'https://schema.org',
-  '@type': 'AboutPage',
-  name: title,
-  description,
-  url: 'https://www.seowithsiva.com/about/',
-  mainEntity: { '@id': 'https://www.seowithsiva.com/#person' },
+  '@graph': [
+    {
+      '@type': 'ProfilePage',
+      '@id': `${site}/about/#webpage`,
+      url: `${site}/about/`,
+      name: 'About C. Sivaraj',
+      inLanguage: 'en',
+      mainEntity: { '@id': personId },
+    },
+    {
+      '@type': 'Person',
+      '@id': personId,
+      name: 'C. Sivaraj',
+      alternateName: ['Sivaraj C', 'Sivaraj'],
+      url: `${site}/about/`,
+      image: `${site}/images/profile-hero.webp`,
+      email: 'mailto:sivarajc.seo@gmail.com',
+      jobTitle: 'SEO Analyst',
+      description:
+        'C. Sivaraj is an SEO analyst and AEO/GEO specialist based in Coimbatore, India, and the founder of SEO With Siva.',
+      disambiguatingDescription: 'SEO professional and founder of SEO With Siva. Not a medical doctor.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Coimbatore',
+        addressRegion: 'Tamil Nadu',
+        addressCountry: 'IN',
+      },
+      worksFor: {
+        '@type': 'Organization',
+        name: 'Orane Healthcare India',
+        alternateName: 'iCliniq',
+        url: 'https://www.icliniq.com/',
+      },
+      alumniOf: [
+        { '@type': 'CollegeOrUniversity', name: 'Kongu Engineering College' },
+        { '@type': 'CollegeOrUniversity', name: 'SNR Sons College' },
+      ],
+      hasCredential: [
+        credential('Enterprise Answer Engine Optimization (AEO)', 'seoClarity'),
+        credential('Generative Engine Content Optimization', 'Edureka'),
+        credential('AI SEO: Mastering Generative Engine Optimization (GEO)', 'SkillUp'),
+        credential('GA4 Mastery', 'Optimize Smart'),
+      ],
+      knowsAbout: [
+        'Generative Engine Optimization',
+        'Answer Engine Optimization',
+        'Technical SEO',
+        'Structured data',
+        'Entity SEO',
+        'Healthcare SEO',
+        'YMYL content',
+        'E-E-A-T',
+        'Local SEO',
+      ],
+      sameAs: [
+        'https://www.linkedin.com/in/sivarajseoanalyst/',
+        'https://x.com/seowithsiva',
+        'https://www.instagram.com/seowithsiva/',
+        'https://www.reddit.com/user/Sivaraj_C/',
+        'https://medium.com/@sivaraj-c',
+        'https://www.quora.com/profile/Sivaraj-29',
+      ],
+    },
+    {
+      '@type': 'Organization',
+      '@id': `${site}/#organization`,
+      name: 'SEO With Siva',
+      alternateName: 'SEOwithSiva',
+      url: `${site}/`,
+      logo: { '@type': 'ImageObject', url: `${site}/images/logo.webp` },
+      description:
+        'SEO education and consulting brand founded by C. Sivaraj, covering traditional search and AI search.',
+      founder: { '@id': personId },
+    },
+    {
+      '@type': 'DefinedTerm',
+      '@id': `${site}/about/#cite-framework`,
+      name: 'SEO With Siva CITE Framework',
+      url: `${site}/blog/cite-framework-get-cited-in-ai-overviews/`,
+      description:
+        'A four-layer method for making content easier for AI systems to find, trust and cite: Content Architecture, Information Gain, Trust Signals and Extraction Optimization.',
+    },
+  ],
 };
+
+const topics = [
+  ['Generative Engine Optimization (GEO)', 'Getting content cited by ChatGPT, Gemini, Perplexity and Google AI Overviews', 'GEO strategy for a large healthcare platform'],
+  ['Answer Engine Optimization (AEO)', 'Structuring pages so engines can lift a direct answer', '60-article pilot; seoClarity certification'],
+  ['YMYL and healthcare SEO', 'E-E-A-T, search and AI visibility for medical content', 'Healthcare SEO since 2022'],
+  ['Technical SEO at scale', 'Crawling, indexing, canonicals, hreflang, Core Web Vitals', 'A site of 70,000+ pages'],
+  ['Structured data and entity SEO', 'FAQ, Product, Review and LocalBusiness schema; entity clarity', 'Schema implementation on a large healthcare platform'],
+  ['Local SEO', 'Google Business Profile, citations, NAP consistency, reviews', 'Multi-location clients at Boostability'],
+];
+
+const cite = [
+  ['C', 'Content Architecture.', 'Use question-led headings, answer first, and make each section stand alone.'],
+  ['I', 'Information Gain.', 'Add something new, such as original data, a case study or a template.'],
+  ['T', 'Trust Signals.', 'Apply E-E-A-T: show author credentials, keep entity details consistent and name your sources.'],
+  ['E', 'Extraction Optimization.', 'Write short direct answers, tables and lists that can be lifted cleanly.'],
+];
+
 ---
 
-<BaseLayout {title} {description} {keywords} author="C. Sivaraj">
+<BaseLayout {title} {description} {keywords} author="C. Sivaraj" entitySchema={false}>
 
 <Fragment slot="head">
   <script type="application/ld+json" set:html={safeJsonLd(aboutPageSchema)} />
@@ -75,6 +180,7 @@ const aboutPageSchema = {
   }
   h1 { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.12; margin-top: 14px; }
   .hero-desc { font-size: 15px; line-height: 1.7; color: var(--muted); margin-top: 20px; max-width: 52ch; }
+  .hero-desc + .hero-desc { margin-top: 12px; }
   .hero-ctas { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
   .hero-socials { display: flex; align-items: center; gap: 8px; margin-top: 24px; flex-wrap: wrap; }
 
@@ -96,13 +202,6 @@ const aboutPageSchema = {
   .stat-card-bottom { right: 8px; bottom: -14px; display: flex; align-items: center; gap: 9px; }
   .stat-green { font-weight: 700; font-size: 22px; color: var(--primary); letter-spacing: -.03em; }
   .stat-lbl { font-size: 11px; color: var(--muted); }
-
-  /* ── INTRO ── */
-  .intro { padding: 110px 0 0; text-align: center; }
-  .intro-wrap { max-width: 820px; margin: 0 auto; }
-  .intro h2 { font-size: clamp(26px, 3.2vw, 38px); margin-top: 14px; }
-  .intro h2 em { font-style: normal; color: var(--primary); }
-  .intro p { font-size: 15px; line-height: 1.7; color: var(--muted); margin: 18px auto 0; max-width: 62ch; }
 
   /* ── STORY ── */
   .about-sec {
@@ -137,19 +236,6 @@ const aboutPageSchema = {
   .pillar strong { display: block; font-weight: 600; font-size: 14px; }
   .pillar span { font-size: 12.5px; color: var(--muted); }
   .pillar span.pillar-check { color: #fff; }
-
-  /* ── STAT BAR ── */
-  .stat-bar { padding-top: 90px; }
-  .stat-bar-card {
-    display: grid; grid-template-columns: repeat(5, 1fr);
-    gap: 20px; padding: 34px 40px; border-radius: 24px;
-    background: var(--surface);
-  }
-  .stat-item { text-align: center; }
-  .stat-item + .stat-item { border-left: 1px solid var(--border); }
-  .stat-num { font-weight: 700; font-size: 34px; letter-spacing: -.04em; color: var(--ink); }
-  .stat-num span { color: var(--primary) !important; }
-  .stat-sub { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
 
   /* ── ACHIEVEMENTS ── */
   .achieve-sec { padding-top: 110px; }
@@ -217,24 +303,87 @@ const aboutPageSchema = {
   .contact-desc { font-size: 14.5px; color: var(--muted); margin: 16px auto 0; max-width: 50ch; line-height: 1.7; }
   .contact-ctas { display: flex; gap: 12px; justify-content: center; margin-top: 28px; flex-wrap: wrap; }
 
+  /* ── ADDED SECTIONS (shared) ── */
+  .sec { padding-top: 110px; }
+  .sec h2 { font-size: clamp(26px, 3.2vw, 40px); }
+  .sec p, .sec li, .sec td { font-size: 15px; line-height: 1.7; color: var(--muted); }
+  .sec strong { color: var(--ink); font-weight: 600; }
+  .sec-lead { margin-top: 16px; max-width: 62ch; }
+  .link { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+  .link:hover { color: var(--primary-dark); }
+  .split { display: grid; grid-template-columns: .85fr 1.15fr; gap: 56px; align-items: start; }
+
+  /* What is SEO With Siva */
+  .offer { list-style: none; margin: 0; padding: 0; }
+  .offer li { display: grid; grid-template-columns: 130px 1fr; gap: 20px; padding: 22px 0; border-top: 1px solid var(--border); }
+  .offer li:first-child { border-top: 0; padding-top: 6px; }
+  .offer strong { font-size: 17px; }
+
+  /* Work experience */
+  .job { display: grid; grid-template-columns: 240px 1fr; gap: 56px; padding: 40px 0; border-top: 1px solid var(--border); }
+  .job:first-of-type { margin-top: 40px; }
+  .job:last-of-type { padding-bottom: 0; }
+  .job-meta { font-size: 13.5px; line-height: 1.6; color: var(--muted); }
+  .job-meta b { display: block; font-size: 15px; font-weight: 600; color: var(--primary); }
+  .job h3 { font-size: 21px; }
+  .job-body > p { margin-top: 10px; max-width: 65ch; }
+  .job ul { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; max-width: 72ch; }
+  .job li { padding-left: 20px; position: relative; }
+  .job li::before { content: ''; position: absolute; left: 0; top: .72em; width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
+
+  /* Tables */
+  .tbl { width: 100%; border-collapse: collapse; text-align: left; }
+  .tbl th, .tbl td { padding: 18px 20px 18px 0; vertical-align: top; border-top: 1px solid var(--border); }
+  .tbl thead th { border-top: 0; padding-top: 0; font-size: 13px; font-weight: 600; color: var(--muted); }
+  .tbl tbody th { font-size: 15px; line-height: 1.6; font-weight: 600; color: var(--ink); }
+  .tbl th:last-child, .tbl td:last-child { padding-right: 0; }
+  .topics { margin-top: 36px; }
+  .topics th:first-child { width: 30%; }
+  .topics th:last-child { width: 28%; }
+  .ymyl-copy p { margin-top: 16px; }
+  .sec p.rule { margin-top: 48px; background: var(--primary-light); border-radius: 24px; padding: 32px 36px; font-size: clamp(18px, 2vw, 22px); line-height: 1.5; font-weight: 600; color: var(--ink); letter-spacing: -.015em; }
+
+  /* Frameworks */
+  .fw { margin-top: 36px; background: var(--surface); border-radius: 28px; padding: 48px; }
+  .fw h3 { font-size: 22px; }
+  .fw > p { margin-top: 12px; max-width: 68ch; }
+  .cite { list-style: none; margin: 32px 0; padding: 0; display: grid; gap: 8px; }
+  .cite li { display: grid; grid-template-columns: 56px 240px 1fr; gap: 20px; align-items: center; background: #fff; border-radius: 16px; padding: 16px 24px 16px 16px; }
+  .cite-l { width: 56px; height: 56px; border-radius: 12px; background: var(--primary); color: #fff; font-size: 26px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+
   /* ── RESPONSIVE ── */
   @media (max-width: 900px) {
     .hero-inner { grid-template-columns: 1fr; padding: 36px 28px 48px; }
     .hero-photo { max-width: 380px; margin: 8px auto 0; }
-    .stat-bar-card { grid-template-columns: repeat(3, 1fr); row-gap: 28px; }
-    .stat-item { border-left: none !important; }
+    .stat-card-left { bottom: 72px; }
     .about-sec { grid-template-columns: 1fr; }
     .about-photo { max-width: 420px; }
     .achieve-grid, .creds-2col, .creds-2col.cols-3, .about-pillars { grid-template-columns: 1fr; }
     .achieve-sec > .wrap > .achieve-inner { padding: 44px 24px; }
+    .split { grid-template-columns: 1fr; gap: 32px; }
+    .job { grid-template-columns: 1fr; gap: 14px; padding: 32px 0; }
+    .fw { padding: 32px 24px; }
+    .cite li { grid-template-columns: 56px 1fr; gap: 4px 16px; }
+    .cite-l { grid-row: span 2; }
+    .cite strong { align-self: end; }
+    .cite li > span:last-child { align-self: start; }
   }
   @media (max-width: 600px) {
     .wrap { padding: 0 16px; }
     .hero-inner { padding: 28px 20px 44px; border-radius: 22px; }
-    .stat-bar-card { padding: 26px 18px; grid-template-columns: repeat(2, 1fr); }
-    .intro, .achieve-sec, .creds-sec, .contact-sec { padding-top: 80px; }
+    .achieve-sec, .creds-sec, .contact-sec { padding-top: 80px; }
     .about-sec { margin-top: 80px; }
-    .stat-bar { padding-top: 70px; }
+    .sec { padding-top: 80px; }
+    .offer li { grid-template-columns: 1fr; gap: 4px; }
+    .fw { padding: 28px 16px; border-radius: 22px; }
+    .cite li { padding: 16px; }
+    .sec p.rule { padding: 24px 22px; }
+    .topics, .topics tbody, .topics tr, .topics tbody th, .topics td { display: block; width: auto; }
+    .topics thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .topics tr { border-top: 1px solid var(--border); padding: 18px 0; }
+    .topics tbody th, .topics td { border: 0; padding: 0; width: auto; }
+    .topics td { margin-top: 8px; }
+    .topics td::before { content: attr(data-label); display: block; font-size: 12.5px; font-weight: 600; color: var(--ink-light); }
     .about-badge { right: 10px; }
     .stat-card-right { top: -26px; right: -6px; }
   }
@@ -246,14 +395,15 @@ const aboutPageSchema = {
     <div class="hero-inner">
       <div>
         <Breadcrumb items={[{ name: 'About', href: '/about/' }]} />
-        <h1>Hi, I'm Sivaraj, the SEO analyst behind <span class="em">SEO With Siva.</span></h1>
-        <p class="hero-desc">SEO Analyst and AEO/GEO specialist based in Coimbatore, India, with 7+ years driving organic growth for large-scale platforms across Google, ChatGPT, Gemini, and Perplexity. Here's my story, my experience, and the credentials behind the results.</p>
+        <h1>Hi, I'm Sivaraj. I do SEO for <span class="em">YMYL and AI search.</span></h1>
+        <p class="hero-desc">I'm an SEO analyst and AEO/GEO specialist in Coimbatore, India. I specialize in <a class="link" href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener">YMYL</a> ("Your Money or Your Life") content, where a wrong answer can affect someone's health, finances or safety.</p>
+        <p class="hero-desc">My job is to make trustworthy content easy to find in Google and easy to cite in ChatGPT, Gemini and Perplexity.</p>
         <div class="hero-ctas">
           <a href="/contact/" class="pill cta">Let's connect →</a>
           <a href="/blog/" class="pill ghost">Read my blog</a>
         </div>
         <div class="hero-socials">
-          <a href="https://www.linkedin.com/in/sivaraj-seo-analyst/" target="_blank" rel="noopener" class="hsoc">
+          <a href="https://www.linkedin.com/in/sivarajseoanalyst/" target="_blank" rel="noopener" class="hsoc">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="#0a66c2"><path d="M4.98 3.5A2.5 2.5 0 002.5 6a2.5 2.5 0 105 0 2.5 2.5 0 00-2.52-2.5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21H18.6v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H11z"/></svg>
             LinkedIn
           </a>
@@ -296,8 +446,8 @@ const aboutPageSchema = {
             <svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/></svg>
           </div>
           <div>
-            <div style="font-weight:700;font-size:13px">12M+</div>
-            <div class="stat-lbl">Google AI citations</div>
+            <div style="font-weight:700;font-size:13px">11.2M</div>
+            <div class="stat-lbl" style="max-width:150px;line-height:1.35">Google generative AI impressions in 28 days</div>
           </div>
         </div>
       </div>
@@ -306,11 +456,20 @@ const aboutPageSchema = {
   <div class="clouds"></div>
 </section>
 
-<!-- ── INTRO / PHILOSOPHY ── -->
-<section class="intro">
-  <div class="wrap intro-wrap">
-    <h2>SEO should be transparent, technical, and built for how search works <em>now</em>.</h2>
-    <p>I believe in giving businesses the knowledge and tools to compete effectively online, not black-box tactics, but transparent, actionable guidance that delivers measurable results across both traditional rankings and AI citations.</p>
+<!-- ── WHAT IS SEO WITH SIVA ── -->
+<section id="what-is-seo-with-siva" class="sec">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2>What is SEO With Siva?</h2>
+        <p class="sec-lead">SEO With Siva is the SEO education and consulting brand I founded. I use it to teach marketers and help businesses get found in both traditional search and AI search.</p>
+      </div>
+      <ul class="offer">
+        <li><strong>Learn:</strong><span>read my <a class="link" href="/blog/">articles on SEO, AEO and GEO</a> or join my <a class="link" href="/courses/">live training</a>.</span></li>
+        <li><strong>Use:</strong><span>try my <a class="link" href="/tools/">free SEO tools</a>, including a regex builder, a search intent classifier and a sitemap extractor.</span></li>
+        <li><strong>Work with me:</strong><span>I consult on AI search optimization, enterprise SEO, technical SEO and content strategy.</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -356,14 +515,36 @@ const aboutPageSchema = {
   </div>
 </div>
 
-<!-- ── STAT BAR ── -->
-<section class="stat-bar wrap">
-  <div class="card stat-bar-card">
-    <div class="stat-item"><div class="stat-num">1,050%<span class="em">.</span></div><div class="stat-sub">Organic session lift (GEO pilot)</div></div>
-    <div class="stat-item"><div class="stat-num">1M<span style="color:var(--cta)">+</span></div><div class="stat-sub">Bing AI citations generated</div></div>
-    <div class="stat-item"><div class="stat-num">12M<span style="color:#1877f2">+</span></div><div class="stat-sub">Google AI citations generated</div></div>
-    <div class="stat-item"><div class="stat-num">70K<span style="color:#1877f2">+</span></div><div class="stat-sub">Pages optimized at scale</div></div>
-    <div class="stat-item"><div class="stat-num">80%<span style="color:#1877f2">.</span></div><div class="stat-sub">Less SEO reporting effort</div></div>
+<!-- ── WORK EXPERIENCE ── -->
+<section id="experience" class="sec">
+  <div class="wrap">
+    <h2>Where have I worked?</h2>
+    <p class="sec-lead">I have worked in SEO since 2019, first at an agency and now in-house on a large healthcare platform.</p>
+    <article class="job">
+      <div class="job-meta"><b>July 2022 to present</b>Coimbatore</div>
+      <div class="job-body">
+        <h3>SEO Analyst, Orane Healthcare India (iCliniq)</h3>
+        <p>I own SEO, technical SEO and GEO strategy for iCliniq, a healthcare platform with more than 70,000 pages.</p>
+        <ul>
+          <li><strong>AI search:</strong> I build FAQ and comparison content, entity signals and structured data that help AI platforms find and cite health content.</li>
+          <li><strong>Technical SEO:</strong> I audit crawling, indexing, canonicals, site speed and site architecture, then see the fixes through to launch.</li>
+          <li><strong>Content:</strong> I plan topic clusters and internal links, and I built an AI-assisted pipeline for content briefs.</li>
+          <li><strong>Authority:</strong> I run link building and digital PR aimed at relevant, trusted sites.</li>
+          <li><strong>Reporting:</strong> I built dashboards in GA4, Search Console, Bing Webmaster Tools and Looker Studio, and I run click-through and engagement tests.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="job">
+      <div class="job-meta"><b>September 2019 to January 2021</b>Coimbatore</div>
+      <div class="job-body">
+        <h3>SEO Executive, Boostability India</h3>
+        <p>I managed SEO from start to finish for more than 25 client websites in healthcare, SaaS, e-commerce and services.</p>
+        <ul>
+          <li><strong>Local SEO:</strong> I improved Google Business Profiles, citations, NAP consistency and review signals for businesses with several locations.</li>
+          <li><strong>Audits and briefs:</strong> I ran technical audits and wrote content briefs based on what searchers wanted.</li>
+        </ul>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -384,22 +565,15 @@ const aboutPageSchema = {
       </div>
       <div class="achieve-card">
         <div class="achieve-cat">AI citations · Google &amp; Bing</div>
-        <span class="achieve-num">12M+</span>
-        <h3>AI citations earned</h3>
-        <p>Generated 1M+ Bing AI citations and 12M+ Google generative-AI citations in 28 days through AI-first content frameworks.</p>
+        <span class="achieve-num">11.2M</span>
+        <h3>1M+ Bing AI citations and 11.2M Google AI impressions</h3>
+        <p>iCliniq content earned 1M+ citations in Bing's AI answers. It also reached 11.2M impressions in Google's generative AI features in 28 days (mid-July to 9 August 2026, Google Search Console).</p>
       </div>
       <div class="achieve-card">
         <div class="achieve-cat">Organic growth · GEO pilot</div>
         <span class="achieve-num">1,050%</span>
         <h3>Organic session lift</h3>
         <p>Led a GEO/AEO pilot across 60 high-value healthcare articles that was then adopted site-wide, driving a 1,050% increase in organic sessions.</p>
-      </div>
-    </div>
-    <div class="achieve-row">
-      <div class="ico achieve-row-ico"><svg viewBox="0 0 24 24" width="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M2 20c0-3 3-5 7-5s7 2 7 5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 12c2.5 0 4.5 1.6 4.5 4"/></svg></div>
-      <div style="flex:1;min-width:240px">
-        <h3>25+ client SEO audits</h3>
-        <p>Ran technical and content audits across 25+ client websites spanning healthcare, SaaS, and services at Boostability, covering crawlability, schema, and site architecture.</p>
       </div>
     </div>
     <div class="achieve-row">
@@ -410,6 +584,63 @@ const aboutPageSchema = {
       </div>
     </div>
    </div>
+  </div>
+</section>
+
+<!-- ── YMYL AND E-E-A-T ── -->
+<section id="ymyl-eeat" class="sec">
+  <div class="wrap">
+    <div class="split">
+      <div class="ymyl-copy">
+        <h2>How do I approach YMYL and E-E-A-T?</h2>
+        <p>On YMYL content, I put trust before keywords. YMYL means "Your Money or Your Life": topics that can affect a person's health, finances or safety. I have worked on health content at iCliniq since 2022, where a wrong or unclear answer can affect a real decision.</p>
+        <p>E-E-A-T stands for Experience, Expertise, Authoritativeness and Trustworthiness. Google <a class="link" href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener">says trust matters most</a> of the four. It is not a single score you can switch on, so I turn it into checks I can make on a page:</p>
+      </div>
+      <table class="tbl">
+        <thead><tr><th scope="col">Signal</th><th scope="col">What I check on a YMYL page</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Experience</th><td>Does the page show first-hand knowledge, such as real cases, data or testing?</td></tr>
+          <tr><th scope="row">Expertise</th><td>Is a qualified person named as the author or reviewer, with credentials readers can verify?</td></tr>
+          <tr><th scope="row">Authoritativeness</th><td>Do trusted sources and consistent profiles support the author and the brand?</td></tr>
+          <tr><th scope="row">Trustworthiness</th><td>Are claims sourced, dates accurate, limits stated and contact details easy to find?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="rule">My rule is simple. I shape how medical content is structured, found and cited. The medical facts belong to qualified doctors.</p>
+  </div>
+</section>
+
+<!-- ── TOPICS ── -->
+<section id="topics" class="sec">
+  <div class="wrap">
+    <h2>Which topics do I know best?</h2>
+    <p class="sec-lead">I write and advise on six connected topics, and each one comes from work I have done myself.</p>
+    <table class="tbl topics" role="table">
+      <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Topic</th><th scope="col" role="columnheader">What I work on</th><th scope="col" role="columnheader">My experience</th></tr></thead>
+      <tbody role="rowgroup">
+        {topics.map(([topic, work, experience]) => (
+          <tr role="row"><th scope="row" role="rowheader">{topic}</th><td role="cell" data-label="What I work on">{work}</td><td role="cell" data-label="My experience">{experience}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ── FRAMEWORKS ── -->
+<section id="frameworks" class="sec">
+  <div class="wrap">
+    <h2>Which frameworks have I developed?</h2>
+    <div class="fw" id="cite-framework">
+      <h3>The SEO With Siva CITE Framework</h3>
+      <p>My CITE Framework is a four-layer method for making content easier for AI systems to find, trust and cite.</p>
+      <ul class="cite">
+        {cite.map(([letter, name, text]) => (
+          <li><span class="cite-l" aria-hidden="true">{letter}</span><strong>{name}</strong><span>{text}</span></li>
+        ))}
+      </ul>
+      <p>On YMYL pages, I start with the T layer. Clean formatting cannot rescue a health or finance page that readers have no reason to trust.</p>
+      <p>Other organizations use the CITE name for different methods. Mine is the version with the four layers above. <a class="link" href="/blog/cite-framework-get-cited-in-ai-overviews/">Read my full CITE Framework guide</a>.</p>
+    </div>
   </div>
 </section>
 
