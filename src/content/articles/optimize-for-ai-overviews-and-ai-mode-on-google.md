@@ -91,7 +91,7 @@ The llms.txt point applies to Google only. Google Search doesn't use the file, s
 
 ## What should you do instead to optimize for AI Overviews and AI Mode?
 
-Google's positive advice is mostly classic SEO. Make pages crawlable and indexable, write original content from real expertise, add useful images and video, and keep local and product details accurate. Crawl access is part of this: [which AI crawlers to block or allow](/blog/blocking-ai-crawlers-ai-search-visibility) explains how robots.txt and CDN rules affect visibility. Structured data is covered in the [schema markup guide](/blog/schema-markup-guide), which explains which types still matter.
+Google's positive advice is mostly classic SEO. Make pages crawlable and indexable, write original content from real expertise, add useful images and video, and keep local and product details accurate. Crawl access is part of this: [which AI crawlers to block or allow](/blog/blocking-ai-crawlers-ai-search-visibility/) explains how robots.txt and CDN rules affect visibility. Structured data is covered in the [schema markup guide](/blog/schema-markup-guide/), which explains which types still matter.
 
 ### Content
 
@@ -126,7 +126,7 @@ Applying Google's guidance to health content, in practice, means named and crede
 
 ## What changed since Gemini 4 Hydrogen launched in Search?
 
-On November 12, 2026, Google made [Gemini 4 Hydrogen](/blog/gemini-4-hydrogen-search-update) the model behind Search for all users. Google says Hydrogen improves query fan-out and links to a wider range of sites. The guide predates the launch but still applies.
+On November 12, 2026, Google made [Gemini 4 Hydrogen](/blog/gemini-4-hydrogen-search-update/) the model behind Search for all users. Google says Hydrogen improves query fan-out and links to a wider range of sites. The guide predates the launch but still applies.
 
 Google's [Search announcement](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/) says "Hydrogen's advanced reasoning supercharges our query fan-out technique in Search, connecting you to a broader range of helpful links than before." Robby Stein, Google's VP of Product for Search, said Hydrogen is "the new default model in AI Mode" ([Search Engine Roundtable](https://www.seroundtable.com/google-search-gemini-4-hydrogen-42526.html)).
 
@@ -156,7 +156,7 @@ Google's guide can't guarantee AI citations, and it doesn't explain how Google p
 
 ## Your next step
 
-Today, open Search Console, export your top 20 pages by clicks, and run the commodity test from step 4 on each one. Pick the weakest page and add one piece of first-hand material this week. For the wider framework, see the [AI-first SEO foundations guide](/blog/ai-first-seo-foundations-the-complete-guide-to-ranking-in-ai-search).
+Today, open Search Console, export your top 20 pages by clicks, and run the commodity test from step 4 on each one. Pick the weakest page and add one piece of first-hand material this week. For the wider framework, see the [AI-first SEO foundations guide](/blog/ai-first-seo-foundations-the-complete-guide-to-ranking-in-ai-search/).
 
 ## Frequently Asked Questions
 

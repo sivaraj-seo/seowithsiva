@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
 import { handleSitemapRequest } from './src/utils/sitemapProxy.mjs';
+import { sendGone } from './src/utils/gone.mjs';
 
 const articlesDir = fileURLToPath(new URL('./src/content/articles', import.meta.url));
 
@@ -51,10 +52,20 @@ const sitemapApiDev = {
   },
 };
 
+// Answers removed URLs with 410 in `astro dev`, using the same list Vercel reads.
+const goneDev = {
+  name: 'gone-dev',
+  configureServer(server) {
+    const { rewrites } = JSON.parse(readFileSync(new URL('./vercel.json', import.meta.url), 'utf-8'));
+    const gone = new Set(rewrites.filter((r) => r.destination === '/api/gone').map((r) => r.source));
+    server.middlewares.use((req, res, next) => (gone.has(req.url.split('?')[0]) ? sendGone(res) : next()));
+  },
+};
+
 export default defineConfig({
   site: 'https://www.seowithsiva.com',
   output: 'static',
-  vite: { plugins: [sitemapApiDev] },
+  vite: { plugins: [sitemapApiDev, goneDev] },
   integrations: [
     sitemap({
       // No changefreq / priority: Google ignores both. Only lastmod is emitted.

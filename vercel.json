@@ -1,5 +1,21 @@
 {
   "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/home/", "destination": "/", "permanent": true },
+    { "source": "/about-me", "destination": "/about/", "permanent": true },
+    { "source": "/about-me/", "destination": "/about/", "permanent": true },
+    { "source": "/feed", "destination": "/rss.xml", "permanent": true },
+    { "source": "/feed/", "destination": "/rss.xml", "permanent": true },
+    { "source": "/blog/get-cited-in-google-ai-overviews", "destination": "/blog/cite-framework-get-cited-in-ai-overviews/", "permanent": true },
+    { "source": "/blog/get-cited-in-google-ai-overviews/", "destination": "/blog/cite-framework-get-cited-in-ai-overviews/", "permanent": true },
+    { "source": "/blog/steps-to-optimize-content-for-ai-search", "destination": "/blog/optimize-for-ai-overviews-and-ai-mode-on-google/", "permanent": true },
+    { "source": "/blog/steps-to-optimize-content-for-ai-search/", "destination": "/blog/optimize-for-ai-overviews-and-ai-mode-on-google/", "permanent": true },
+    { "source": "/blog/seo-aeo-geo-in-2026", "destination": "/blog/aeo-and-geo-strategy/", "permanent": true },
+    { "source": "/blog/seo-aeo-geo-in-2026/", "destination": "/blog/aeo-and-geo-strategy/", "permanent": true },
+    { "source": "/blog/generative-engine-optimisation", "destination": "/blog/aeo-and-geo-strategy/", "permanent": true },
+    { "source": "/blog/generative-engine-optimisation/", "destination": "/blog/aeo-and-geo-strategy/", "permanent": true },
+    { "source": "/blog/aeo-checklist", "destination": "/blog/aeo-and-geo-strategy/", "permanent": true },
+    { "source": "/blog/aeo-checklist/", "destination": "/blog/aeo-and-geo-strategy/", "permanent": true },
     { "source": "/about", "destination": "/about/", "permanent": true },
     { "source": "/contact", "destination": "/contact/", "permanent": true },
     { "source": "/articles", "destination": "/blog/", "permanent": true },
@@ -10,6 +26,23 @@
     { "source": "/blog/:slug", "destination": "/blog/:slug/", "permanent": true },
     { "source": "/tools/striking-distance", "destination": "/tools/", "permanent": true },
     { "source": "/tools/striking-distance/", "destination": "/tools/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/blog/bing-grounding-index-geo-strategy/", "destination": "/api/gone" },
+    { "source": "/bing-grounding-index-geo-strategy-2026", "destination": "/api/gone" },
+    { "source": "/bing-grounding-index-geo-strategy-2026/", "destination": "/api/gone" },
+    { "source": "/blog/is-seo-dead-in-2026/", "destination": "/api/gone" },
+    { "source": "/blog/google-ranking-vs-llm-signals/", "destination": "/api/gone" },
+    { "source": "/blog/ai-hallucinating-about-your-brand/", "destination": "/api/gone" },
+    { "source": "/blog/rank-higher-on-google-maps/", "destination": "/api/gone" },
+    { "source": "/tag/geo", "destination": "/api/gone" },
+    { "source": "/tag/geo/", "destination": "/api/gone" },
+    { "source": "/tag/seo-tips", "destination": "/api/gone" },
+    { "source": "/tag/seo-tips/", "destination": "/api/gone" },
+    { "source": "/portfolios/social-marketing-2", "destination": "/api/gone" },
+    { "source": "/portfolios/social-marketing-2/", "destination": "/api/gone" },
+    { "source": "/portfolios/cpa-marketing-2", "destination": "/api/gone" },
+    { "source": "/portfolios/cpa-marketing-2/", "destination": "/api/gone" }
   ],
   "headers": [
     {

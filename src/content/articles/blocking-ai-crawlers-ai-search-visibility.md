@@ -125,7 +125,7 @@ curl -s -o /dev/null -w "%{http_code}\n" \
 
 A 403 or a challenge page here means something upstream is overriding your robots.txt.
 
-<div class="internal-link-card" style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:linear-gradient(180deg,#ecfdf5,#ffffff);border:1px solid #a7f3d0;border-radius:20px;padding:24px 28px;margin:44px 0;"><div style="flex:1;min-width:180px;"><div style="font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#047857;margin-bottom:6px;">Internal link</div><a href="/blog/crawl-budget-optimization" style="font-size:15px;font-weight:700;color:#111418;line-height:1.3;text-decoration:none;">Crawl budget optimization: a practical guide for 2026</a></div><a href="/blog/crawl-budget-optimization" class="internal-link-btn" style="display:inline-block;white-space:nowrap;background:#059669;color:#fff;font-size:13px;font-weight:600;padding:11px 20px;border-radius:999px;text-decoration:none;">Read article →</a></div>
+<div class="internal-link-card" style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:linear-gradient(180deg,#ecfdf5,#ffffff);border:1px solid #a7f3d0;border-radius:20px;padding:24px 28px;margin:44px 0;"><div style="flex:1;min-width:180px;"><div style="font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#047857;margin-bottom:6px;">Internal link</div><a href="/blog/crawl-budget-optimization/" style="font-size:15px;font-weight:700;color:#111418;line-height:1.3;text-decoration:none;">Crawl budget optimization: a practical guide for 2026</a></div><a href="/blog/crawl-budget-optimization/" class="internal-link-btn" style="display:inline-block;white-space:nowrap;background:#059669;color:#fff;font-size:13px;font-weight:600;padding:11px 20px;border-radius:999px;text-decoration:none;">Read article →</a></div>
 
 ## Three robots.txt Setups for Three Goals
 
@@ -184,7 +184,7 @@ Block the search and user-fetch tokens for each vendor, *and* turn the Search ge
 
 ## So Should You Block AI Crawlers?
 
-There's no single right answer, but the trade-off is clearer than most debates suggest. For how Google's AI features use Googlebot and the Search Console control, see [how to optimize for AI Overviews and AI Mode](/blog/optimize-for-ai-overviews-and-ai-mode-on-google).
+There's no single right answer, but the trade-off is clearer than most debates suggest. For how Google's AI features use Googlebot and the Search Console control, see [how to optimize for AI Overviews and AI Mode](/blog/optimize-for-ai-overviews-and-ai-mode-on-google/).
 
 **Reasons to block training crawlers:**
 
@@ -206,7 +206,7 @@ For most businesses, Goal 2 is the sensible default: opt out of training if you 
 
 ## Conclusion
 
-Blocking AI crawlers doesn't hurt your AI search visibility on its own. Blocking the *wrong* AI crawlers does. Training bots and search bots are separate switches, Google's AI Overviews follow neither, and your CDN may be overriding all of it. For the full set of technical checks, see [technical SEO checks](/blog/technical-seo-checks).
+Blocking AI crawlers doesn't hurt your AI search visibility on its own. Blocking the *wrong* AI crawlers does. Training bots and search bots are separate switches, Google's AI Overviews follow neither, and your CDN may be overriding all of it. For the full set of technical checks, see [technical SEO checks](/blog/technical-seo-checks/).
 
 This week, do three things: 
 

@@ -22,7 +22,7 @@ faqs:
 
 In 2026, the highest-value types are Organization, Article, Product (with Offer), LocalBusiness, BreadcrumbList, Review snippet, Event, Video, and Recipe. FAQ and HowTo rich results no longer appear in Google, though the markup itself is still valid.
 
-<div class="internal-link-card" style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:linear-gradient(180deg,#ecfdf5,#ffffff);border:1px solid #a7f3d0;border-radius:20px;padding:24px 28px;margin:44px 0;"><div style="flex:1;min-width:180px;"><div style="font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#047857;margin-bottom:6px;">Internal link</div><a href="/blog/technical-seo-checks" style="font-size:15px;font-weight:700;color:#111418;line-height:1.3;text-decoration:none;">Technical SEO checks: 25-point website checklist</a></div><a href="/blog/technical-seo-checks" class="internal-link-btn" style="display:inline-block;white-space:nowrap;background:#059669;color:#fff;font-size:13px;font-weight:600;padding:11px 20px;border-radius:999px;text-decoration:none;">Read article →</a></div>
+<div class="internal-link-card" style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:linear-gradient(180deg,#ecfdf5,#ffffff);border:1px solid #a7f3d0;border-radius:20px;padding:24px 28px;margin:44px 0;"><div style="flex:1;min-width:180px;"><div style="font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#047857;margin-bottom:6px;">Internal link</div><a href="/blog/technical-seo-checks/" style="font-size:15px;font-weight:700;color:#111418;line-height:1.3;text-decoration:none;">Technical SEO checks: 25-point website checklist</a></div><a href="/blog/technical-seo-checks/" class="internal-link-btn" style="display:inline-block;white-space:nowrap;background:#059669;color:#fff;font-size:13px;font-weight:600;padding:11px 20px;border-radius:999px;text-decoration:none;">Read article →</a></div>
 
 *Schema markup is code that labels the content on a page so machines don't have to guess. A human sees "₹1,299" next to a product photo and knows it's a price. A crawler sees a string of characters. Schema markup says: this is a Product, this is its Offer, the price is 1299, the currency is INR, and it's in stock.*
 
@@ -266,7 +266,7 @@ The era of adding schema just to grab extra SERP space is mostly over. What rema
 
 Start with three steps: add a complete Organization block with sameAs links on your homepage, add Article or Product markup to your main templates, and run your top 10 URLs through the Rich Results Test. Then check Search Console's enhancement reports monthly.
 
-**Want your schema audited across every template?** <a href="/contact" class="internal-link-inline" style="display:inline-block;border:1.5px solid #a7f3d0;border-radius:999px;padding:1px 10px;background:#ecfdf5;color:#047857;font-weight:600;text-decoration:none;">Book a structured data audit →</a> and get a prioritized fix list.
+**Want your schema audited across every template?** <a href="/contact/" class="internal-link-inline" style="display:inline-block;border:1.5px solid #a7f3d0;border-radius:999px;padding:1px 10px;background:#ecfdf5;color:#047857;font-weight:600;text-decoration:none;">Book a structured data audit →</a> and get a prioritized fix list.
 
 ## FAQ
 
