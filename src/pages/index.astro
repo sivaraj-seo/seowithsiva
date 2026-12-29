@@ -29,7 +29,6 @@ const services = [
   {
     name: 'Technical SEO',
     cta: 'Request a Technical SEO Audit',
-    href: '/services/technical-seo-audit/',
     text: 'I audit crawling, indexing, canonicals, site speed and site architecture, then see the fixes through to launch.',
     icon: '<path d="M10 13a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 11a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/>',
   },
@@ -773,7 +772,7 @@ const serviceSchema = {
           </div>
           <h3>{s.name}</h3>
           <p>{s.text}</p>
-          <a href={s.href ?? '/contact/'} class="btn">
+          <a href="/contact/" class="btn">
             {s.cta}
             <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>

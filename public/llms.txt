@@ -14,7 +14,6 @@
 ## Services
 
 - [Home](https://www.seowithsiva.com/): AI Search Optimization (AEO/GEO), Enterprise SEO, Technical SEO, Content Strategy, Semantic & Entity SEO, Analytics & Reporting.
-- [Technical SEO Audit](https://www.seowithsiva.com/services/technical-seo-audit/): An audit of crawling, indexing, canonicals, rendering, site speed, architecture, structured data and AI crawler access, delivered as a ranked fix list for developers.
 - [Contact](https://www.seowithsiva.com/contact/): SEO, AEO, and AI search consulting. Based in Coimbatore, Tamil Nadu, India; serving clients worldwide remotely.
 - [Book a free 30-minute call](https://calendar.app.google/FwUxXeGAFCdvuvGN6): A review of how a site shows up in Google and AI answer engines, plus next strategic moves. Email: sivarajc.seo@gmail.com.
 

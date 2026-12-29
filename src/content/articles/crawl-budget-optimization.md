@@ -211,7 +211,7 @@ GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and others don't use Google's c
 
 ## Conclusion
 
-For the wider audit these checks belong to, see [technical SEO checks](/blog/technical-seo-checks), or have me run them for you with a [technical SEO audit](/services/technical-seo-audit/).
+For the wider audit these checks belong to, see [technical SEO checks](/blog/technical-seo-checks).
 
 * Most sites don't have a crawl budget problem; they have a crawl *waste* problem. Before trying to get Google to crawl more, make sure it isn't spending its visits on sort orders, cart links, soft 404s, and redirect chains.  
 * Start with three steps this week: export your Crawl stats baseline, run the log script above to see where Googlebot actually spends its time, and block the biggest parameter pattern that has no search value. Then measure again in 30 days.
