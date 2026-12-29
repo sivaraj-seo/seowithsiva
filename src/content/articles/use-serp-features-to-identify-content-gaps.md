@@ -13,7 +13,7 @@ keyTakeaways:
   - "Google shows featured snippets when its systems judge that a specific passage on a page can answer the question. You cannot mark a page as one."
   - "On a real Google India results page for this article's keyword, two of four People Also Ask questions were off-topic, so filtering matters as much as collecting."
   - "Google says SERP elements can look different by device, country and language, so one screenshot is evidence of one search context."
-  - "Google's December 2026 core update ran from 24 November to 18 December, and its January 2027 core update began on 16 December and was still rolling out on 29 December. Measure changes with weeks outside both windows."
+  - "Google's December 2026 core update ran from 24 November to 18 December. On 16 December it pre-announced a January 2027 core update, with no rollout confirmed as of 29 December. Measure changes with weeks outside any core update rollout."
 howToSteps:
   - name: "Define the keyword and its intent"
     text: "Write down the primary keyword, the audience, and what the reader should be able to do afterwards. Decide whether the searcher wants a definition, a tutorial, or a tool. Start with the main question the page must answer, not with a list of hundreds of keywords."
