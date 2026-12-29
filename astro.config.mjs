@@ -27,6 +27,7 @@ const pageFiles = {
   '/contact/': 'src/pages/contact.astro',
   '/blog/': 'src/pages/blog/index.astro',
   '/courses/': 'src/pages/courses/index.astro',
+  '/services/technical-seo-audit/': 'src/pages/services/technical-seo-audit.astro',
   '/tools/': 'src/pages/tools/index.astro',
   '/tools/regex-builder/': 'src/pages/tools/regex-builder.astro',
   '/tools/search-intent-classifier/': 'src/pages/tools/search-intent-classifier.astro',

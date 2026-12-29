@@ -30,7 +30,14 @@ function isPrivateIp(ip) {
     );
   }
   const v = ip.toLowerCase();
-  if (v.startsWith('::ffff:')) return isPrivateIp(v.slice(7));
+  if (v.startsWith('::ffff:')) {
+    const rest = v.slice(7);
+    if (net.isIPv4(rest)) return isPrivateIp(rest);
+    // URL parsing rewrites ::ffff:127.0.0.1 to its hex form, ::ffff:7f00:1.
+    const [hi, lo] = rest.split(':').map((h) => parseInt(h, 16));
+    if (!Number.isInteger(hi) || !Number.isInteger(lo)) return true;
+    return isPrivateIp([hi >> 8, hi & 255, lo >> 8, lo & 255].join('.'));
+  }
   return v === '::1' || v === '::' || v.startsWith('fc') || v.startsWith('fd') || v.startsWith('fe80');
 }
 

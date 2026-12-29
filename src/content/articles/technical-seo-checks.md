@@ -262,6 +262,8 @@ Technical SEO isn't glamorous, but it's the foundation everything else stands on
 
 Start today with the three highest-leverage checks: read your robots.txt, open the Page Indexing report in Search Console, and check your Core Web Vitals field data. Those 30 minutes will tell you where your biggest problems are.
 
+If you would rather have someone run the checks and rank the fixes for you, see my [technical SEO audit service](/services/technical-seo-audit/).
+
 ## Frequently Asked Questions
 
 ### What is the most important technical SEO check?
