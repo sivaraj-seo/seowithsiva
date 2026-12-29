@@ -16,31 +16,37 @@ const citeGuide = '/blog/cite-framework-get-cited-in-ai-overviews/';
 const services = [
   {
     name: 'AI Search Optimization (AEO / GEO)',
+    cta: 'Get AEO & GEO Help',
     text: 'I structure your pages so Google AI Overviews, ChatGPT, Gemini, Perplexity and Copilot can lift and cite a direct answer.',
     icon: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>',
   },
   {
     name: 'Enterprise SEO',
+    cta: 'Plan an Enterprise SEO Strategy',
     text: 'One SEO strategy for very large sites, drawn from my work on a healthcare platform with 70,000+ pages.',
     icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/>',
   },
   {
     name: 'Technical SEO',
+    cta: 'Request a Technical SEO Audit',
     text: 'I audit crawling, indexing, canonicals, site speed and site architecture, then see the fixes through to launch.',
     icon: '<path d="M10 13a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 11a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/>',
   },
   {
     name: 'Content Strategy',
+    cta: 'Build a Topic Cluster Strategy',
     text: 'Topic clusters, internal links and content briefs based on what searchers want, with trust checks for YMYL topics.',
     icon: '<path d="M5 7h14M5 12h14M5 17h8"/>',
   },
   {
     name: 'Semantic & Entity SEO',
+    cta: 'Improve Entity SEO & Schema',
     text: 'Structured data and consistent entity details, so search and AI engines know who you are and what you cover.',
     icon: '<circle cx="7" cy="7" r="2"/><circle cx="17" cy="7" r="2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 7h6M7 9v6M9 17h6"/>',
   },
   {
     name: 'Analytics & Reporting',
+    cta: 'Set Up an SEO Dashboard',
     text: 'Dashboards in GA4, Search Console, Bing Webmaster Tools and Looker Studio that show organic and AI visibility together.',
     icon: '<path d="M6 20v-8M12 20V6M18 20v-11"/>',
   },
@@ -766,8 +772,8 @@ const serviceSchema = {
           </div>
           <h3>{s.name}</h3>
           <p>{s.text}</p>
-          <a href="/contact/" class="btn" aria-label={`Enquire about ${s.name}`}>
-            Learn More
+          <a href="/contact/" class="btn">
+            {s.cta}
             <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
         </div>

@@ -7,7 +7,7 @@
 - [About C. Sivaraj](https://www.seowithsiva.com/about/): Background, experience, education, and certifications.
 - Currently SEO Analyst at Orane Healthcare India Pvt Ltd (iCliniq), Coimbatore (Jul 2022-Present), owning SEO and GEO/AEO strategy end to end across a 70,000+ page international medical platform, with 40%+ of organic traffic from outside India.
 - Previously SEO Executive at Boostability India, Coimbatore (Sep 2019-Jan 2021), running technical and content audits across 25+ client websites spanning healthcare, SaaS, and services.
-- Key results: 1,050% organic session lift from a GEO/AEO pilot, 1M+ Bing AI citations, 12M+ Google generative-AI citations, 70,000+ pages optimized at scale.
+- Key results: 1,050% organic session lift from a GEO/AEO pilot, 1M+ Bing AI citations, 11.2M impressions in Google generative AI features in 28 days, 70,000+ pages optimized at scale.
 - Certifications: Enterprise Answer Engine Optimization (AEO) from seoClarity; Generative Engine Content Optimization from Edureka; AI SEO: Mastering Generative Engine Optimization (GEO) from SkillUp; GA4 Mastery from Optimize Smart.
 - Education: MBA in Marketing, Kongu Engineering College; BSc Computer Science, SNR Sons College.
 
@@ -19,7 +19,7 @@
 
 ## Tools
 
-- [Tools hub](https://www.seowithsiva.com/tools/): Free browser-based SEO tools. No sign-up, and no data leaves the browser.
+- [Tools hub](https://www.seowithsiva.com/tools/): Free browser-based SEO tools. No sign-up. Files loaded into a tool stay in the browser; tools that read a live URL fetch it through this site.
 - [Regex Builder for Google Search Console](https://www.seowithsiva.com/tools/regex-builder/): Build, test and explain RE2 regex for Google Search Console filters. Includes 16 ready-made patterns (question queries, brand variants, intent groups, URL folders and parameters), validation against a real RE2 engine, a plain-English pattern explainer, and a tester that accepts a Search Console CSV export to show clicks, impressions, CTR and average position for the matched group.
 - [Search Intent Classifier](https://www.seowithsiva.com/tools/search-intent-classifier/): Auto-categorize search queries as informational, commercial, navigational or transactional, with the signal words behind each label and a secondary intent for mixed queries. Accepts a Search Console or keyword-tool CSV and shows clicks, impressions, CTR, average position and search volume by intent. Runs entirely in the browser.
 

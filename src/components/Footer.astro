@@ -146,7 +146,9 @@ const year = new Date().getFullYear();
   @media (max-width: 900px) {
     .footer-brief { grid-template-columns: 1fr; }
     .footer-brief > .footer-pref { grid-column: 1; grid-row: auto; margin-top: 14px; flex-wrap: wrap; }
-    .footer-cols { grid-template-columns: repeat(3, 1fr); }
+    .footer-cols { grid-template-columns: repeat(4, 1fr); }
+    /* Full width, so the email address stays on one line */
+    .footer-col:first-child { grid-column: 1 / -1; }
   }
   @media (max-width: 560px) {
     .site-footer { padding: 24px 14px 18px; }
